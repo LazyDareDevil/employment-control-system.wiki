@@ -2,6 +2,7 @@
 
 - [Home](https://github.com/LazyDareDevil/employment-control-system/wiki/Home)
 - [Components](https://github.com/LazyDareDevil/employment-control-system/wiki/Components)
+- [Software Architecture](https://github.com/LazyDareDevil/employment-control-system/wiki/Software-Architecture)
 - Instructions
   - [Issues labels system](https://github.com/LazyDareDevil/employment-control-system/wiki/Issues-labels-system)
   - [Business & system analyst's instruction](https://github.com/LazyDareDevil/employment-control-system/wiki/Business-&-system-analyst's-instruction)
