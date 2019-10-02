@@ -8,6 +8,7 @@
 
 Участники: 
 - [Николаева Ирина](https://github.com/LazyDareDevil)
+- [Беховский Михаил](https://github.com/MikhailBekhovskiy) 
 - [Бусел Владислав](https://github.com/vladbusel) 
 
 ## Разработка
@@ -29,7 +30,7 @@
 Участники: 
 - [Бусел Владислав](https://github.com/vladbusel) 
 - [Беховский Михаил](https://github.com/MikhailBekhovskiy) 
-- [Ахметов Аскар](https://github.com/askarakhmetov)
+- [Шишкин Валентин](https://github.com/valentinnsh)
 
 **WEB, клиент-сервер**
 
@@ -38,5 +39,4 @@
 Приложение будет иметь адаптивный дизайн - возможность просмотра данных на любом устройстве.
 
 Участники:
-- [Крылова Ольга](https://github.com/olyakrylo) 
-- Павлова Екатерина
+- [Крылова Ольга](https://github.com/olyakrylo)
