@@ -130,7 +130,7 @@
     * изучены мат. методы улучшения определения местоположения по RSSI
 * Анализ данных
     * начата разработка бэкэнда с БД
-    * начата разработка алгоритма для построения маршрута
+    * практически готов алгоритм для построения маршрута
 * WEB
     * построен фронтэнд основного функционала для мобильного приложения
     * [video with mobile-app frontend functional](https://github.com/LazyDareDevil/employment-control-system/blob/inform_branch/some_data/RPReplay_Final1572007649.mov)
