@@ -1,5 +1,7 @@
 # Здесь будут фиксироваться основные моменты работы над проектом в разделении по итерациям.
 
+[Презентация последнего отчета (26.10.19)](https://docs.google.com/presentation/d/18w4GZq2XeAron82LPbylrQypEvUqx16VQhlF0vtipQU/edit?usp=sharing)
+
 ## Итерация 1 (7.09 - 21.09)
 
 Распределение на команды. Получено [ТЗ](https://drive.google.com/file/d/1WnYkVXPWOoTcv5gGeeBT_lE8gEazVyIa/view), изучали его, разбирали, на какие задачи можно разбить проект, что нужно изучать.
