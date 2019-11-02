@@ -145,7 +145,7 @@
 * Продолжается изучение Azure.
 * Фронт часть доделана, но не решены вопросы, связанные с проблемами на Android.
 
-![https://raw.githubusercontent.com/LazyDareDevil/employment-control-system/inform_branch/some_data/67966603-3c700d80-fc15-11e9-8f6a-1e4b04496980.png](design)
+![design](https://github.com/LazyDareDevil/employment-control-system/blob/inform_branch/some_data/67966603-3c700d80-fc15-11e9-8f6a-1e4b04496980.png)
 
 
 ## Итерация 6 (2.11 - 16.11)
