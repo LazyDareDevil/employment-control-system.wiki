@@ -1,6 +1,6 @@
 # Здесь будут фиксироваться основные моменты работы над проектом в разделении по итерациям.
 
-[Презентация последнего отчета (2.11.19)](https://docs.google.com/presentation/d/1OMJazT8Qm8fs_bxdJgdbpdchi1RKV9RlnYITc6gWmjs/edit?usp=sharing)
+[Презентация последнего отчета (16.11.19)](https://docs.google.com/presentation/d/1luMU4FZ-yBg3fi6o387IWnKto7rKk_SoX2GnSn1Os4Y/edit?usp=drivesdk&ouid=114826245559712006744)
 
 ## Итерация 1 (7.09 - 21.09)
 
