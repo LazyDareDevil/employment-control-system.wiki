@@ -10,4 +10,8 @@
   - [Development instruction](https://github.com/LazyDareDevil/employment-control-system/wiki/Development-instruction)
   - [Research Instruction](https://github.com/LazyDareDevil/employment-control-system/wiki/Research-Instruction)
   - [Test instruction](https://github.com/LazyDareDevil/employment-control-system/wiki/Test-instruction)
+- Knowledge Base
+  - [IoT](https://github.com/LazyDareDevil/employment-control-system/wiki/IoT)
+  - [Data Analysis](https://github.com/LazyDareDevil/employment-control-system/wiki/Data-Analysis)
+  - [WEB](https://github.com/LazyDareDevil/employment-control-system/wiki/WEB)
 - Documentation
